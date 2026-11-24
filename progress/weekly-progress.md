@@ -52,4 +52,24 @@ Week 2 / (2026) Nov 07-14
 ---
 
 Week 3 / (2026) Nov 14-21
-Aysor Erekoyan...
+
+### Topics Studied
+- // General review of theories, knowledge, and skills //
+
+### Practical Work
+- TryHackMe.com
+- LetsDefend.io
+
+### Test Results
+- No test needed
+
+### Mistakes & Weak Areas
+- *Empty*
+
+### Next Week Goals
+- Task: SOC Log Analysis - 100 Security Events | Source: chatgpt.com
+
+---
+
+Week 4 / (2026) Nov 21-28
+shutov...
