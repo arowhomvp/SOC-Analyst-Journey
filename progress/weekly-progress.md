@@ -68,8 +68,29 @@ Week 3 / (2026) Nov 14-21
 
 ### Next Week Goals
 - Task: SOC Log Analysis - 100 Security Events | Source: chatgpt.com
+- NTLM authentication
 
 ---
 
 Week 4 / (2026) Nov 21-28
-shutov...
+
+### Topics Studied
+- NTLM authentication
+- Windows AD review
+- 10 SOC Log Analysis(10/100)
+
+### Practical Work
+- TryHackMe.com
+- LetsDefend.io
+
+### Test Results
+- No test needed
+
+### Mistakes & Weak Areas
+- Zbaxvacutyun
+
+### Next Week Goals
+- 90 SOC LOG analysis
+
+---
+
