@@ -10,6 +10,7 @@ Week 1 / (2026) Nov 01-07
 ### Practical Work
 - TryHackMe.com
 - LetsDefend.io
+- Chatgpt.com
 
 ### Test Results
 - Score: 65/100
@@ -37,6 +38,7 @@ Week 2 / (2026) Nov 07-14
 ### Practical Work
 - TryHackMe.com
 - LetsDefend.io
+- Chatgpt.com
 
 ### Test Results
 - Score: 65/100
@@ -59,6 +61,7 @@ Week 3 / (2026) Nov 14-21
 ### Practical Work
 - TryHackMe.com
 - LetsDefend.io
+- Chatgpt.com
 
 ### Test Results
 - No test needed
@@ -82,6 +85,7 @@ Week 4 / (2026) Nov 21-28
 ### Practical Work
 - TryHackMe.com
 - LetsDefend.io
+- Chatgpt.com
 
 ### Test Results
 - No test needed
@@ -94,3 +98,27 @@ Week 4 / (2026) Nov 21-28
 
 ---
 
+Week 5 / (2026) Dec 01-07
+
+### Topics Studied
+- Log Fields
+- 10 SOC Log Analysis(20/100)
+
+### Practical Work
+- TryHackMe.com
+- LetsDefend.io
+- Chatgpt.com
+
+### Test Results
+- No test needed
+
+### Mistakes & Weak Areas
+- Zbaxvacutyun
+
+### Next Week Goals
+- 70 SOC log Analysis
+
+---
+
+Week 6 / (2026) Dec 07-14
+shutov...
