@@ -116,9 +116,31 @@ Week 5 / (2026) Dec 01-07
 - Zbaxvacutyun
 
 ### Next Week Goals
-- 70 SOC log Analysis
+- 80 SOC log Analysis
 
 ---
 
 Week 6 / (2026) Dec 07-14
+
+### Topics Studied
+- Powershell commands
+- 15 SOC Log Analysis(35/100)
+
+### Practical Work
+- TryHackMe.com
+- LetsDefend.io
+- Chatgpt.com
+
+### Test Results
+- No test needed
+
+### Mistakes & Weak Areas
+- Zbaxvacutyun
+
+### Next Week Goals
+- 65 SOC log Analysis
+
+---
+
+Week 7 / (2026) Dec 14-21
 shutov...
