@@ -70,7 +70,7 @@ Week 3 / (2026) Nov 14-21
 - *Empty*
 
 ### Next Week Goals
-- Task: SOC Log Analysis - 100 Security Events | Source: chatgpt.com
+- Task: SOC Log Analysis - 50 Security Events | Source: chatgpt.com
 - NTLM authentication
 
 ---
@@ -80,7 +80,7 @@ Week 4 / (2026) Nov 21-28
 ### Topics Studied
 - NTLM authentication
 - Windows AD review
-- 10 SOC Log Analysis(10/100)
+- 10 SOC Log Analysis(10/50)
 
 ### Practical Work
 - TryHackMe.com
@@ -94,7 +94,7 @@ Week 4 / (2026) Nov 21-28
 - Zbaxvacutyun
 
 ### Next Week Goals
-- 90 SOC LOG analysis
+- 40 SOC LOG analysis
 
 ---
 
@@ -102,7 +102,7 @@ Week 5 / (2026) Dec 01-07
 
 ### Topics Studied
 - Log Fields
-- 10 SOC Log Analysis(20/100)
+- 10 SOC Log Analysis(20/50)
 
 ### Practical Work
 - TryHackMe.com
@@ -116,7 +116,7 @@ Week 5 / (2026) Dec 01-07
 - Zbaxvacutyun
 
 ### Next Week Goals
-- 80 SOC log Analysis
+- 30 SOC log Analysis
 
 ---
 
@@ -124,7 +124,7 @@ Week 6 / (2026) Dec 07-14
 
 ### Topics Studied
 - Powershell commands
-- 15 SOC Log Analysis(35/100)
+- 15 SOC Log Analysis(35/50)
 
 ### Practical Work
 - TryHackMe.com
@@ -138,9 +138,36 @@ Week 6 / (2026) Dec 07-14
 - Zbaxvacutyun
 
 ### Next Week Goals
-- 65 SOC log Analysis
+- 15 SOC log Analysis
 
 ---
 
 Week 7 / (2026) Dec 14-21
+
+### Topics Studied
+- Sysmon, powershell, cmd terms
+- 15 SOC Log Analysis(35/50)
+
+### Practical Work
+- TryHackMe.com
+- LetsDefend.io
+- Chatgpt.com
+
+### Test Results
+- 92/100(%)
+
+### Mistakes & Weak Areas
+- Zbaxvacutyun
+
+### Next Week Goals
+- Windows Internals
+- Windows Authentication
+- Network Fundamentals
+- Cyber Threats
+- Malware Analysis
+- Incident Response
+
+---
+
+Week 8 / (2026) Dec 21-28
 shutov...
