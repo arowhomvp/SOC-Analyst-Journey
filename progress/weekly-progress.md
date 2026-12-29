@@ -170,4 +170,29 @@ Week 7 / (2026) Dec 14-21
 ---
 
 Week 8 / (2026) Dec 21-28
+
+### Topics Studied
+- Windows Internals
+
+### Practical Work
+- TryHackMe.com
+- LetsDefend.io
+- Chatgpt.com
+
+### Test Results
+- 95/100(%)
+
+### Mistakes & Weak Areas
+- Windows Privileges
+
+### Next Week Goals
+- Windows Authentication
+- Network Fundamentals
+- Cyber Threats
+- Malware Analysis
+- Incident Response
+
+---
+
+Week 9 / (2027) Jan 01-07
 shutov...
